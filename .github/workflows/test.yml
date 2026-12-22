@@ -75,7 +75,7 @@ jobs:
           - tool: terraform
             version: "1.17.3"
           - tool: opentofu
-            version: "1.13.12"
+            version: "1.13.13"
 
     steps:
       - name: Check out code
